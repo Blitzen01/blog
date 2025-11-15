@@ -1,0 +1,17 @@
+/* Add this to your CSS file or within a <style> tag in the <head> */
+.copied-success {
+    /* Temporarily change color to green and scale up */
+    color: #28a745 !important; /* Viber green */
+    transform: scale(1.2);
+    transition: transform 0.2s, color 0.2s;
+}
+
+.social-icon-link {
+    transition: color 0.3s ease, transform 0.2s ease;
+    display: inline-block;
+}
+
+.social-icon-link:hover {
+    color: var(--bs-primary) !important; /* Assuming 'primary' is a vibrant color */
+    transform: translateY(-2px);
+}

@@ -1,0 +1,113 @@
+
+:root {
+  --violet-blue: #54028a;
+  --light-blue: #00BFFF;
+  --text-dark: #212529;
+  --text-light: #F8F9FA;
+  --background-white: #FFFFFF;
+  --light-gray: #e6e6e6;
+
+  /* Bootstrap Variable Overrides */
+  --bs-primary: var(--violet-blue);
+  --bs-secondary: var(--light-blue);
+  --bs-body-bg: var(--background-white);
+  --bs-body-color: var(--text-dark);
+}
+
+/* Apply body background and text color to ensure consistency */
+body {
+    background-color: var(--bs-body-bg) !important;
+    color: var(--bs-body-color) !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+
+/* ======================================= */
+/* 2. BUTTONS (Most Critical Override) */
+/* ======================================= */
+
+/* --- Primary Button Overrides --- */
+.btn-primary {
+  /* Standard colors using CSS variables (preferred) */
+  --bs-btn-color: var(--text-light);
+  --bs-btn-bg: var(--violet-blue);
+  --bs-btn-border-color: var(--violet-blue);
+
+  /* Hover state */
+  --bs-btn-hover-color: var(--text-light);
+  --bs-btn-hover-bg: var(--light-blue);
+  --bs-btn-hover-border-color: var(--light-blue);
+
+  /* Active/Focus states */
+  --bs-btn-active-bg: #370066;
+  --bs-btn-active-border-color: #370066;
+  
+  /* Fallback using !important if needed for older Bootstrap versions/complex setups */
+  background-color: var(--violet-blue) !important;
+  border-color: var(--violet-blue) !important;
+  color: var(--text-light) !important;
+}
+
+/* --- Primary Button Hover/Focus Specificity --- */
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--light-blue) !important;
+  border-color: var(--light-blue) !important;
+  color: var(--text-light) !important;
+}
+
+/* ======================================= */
+/* 3. LINKS & TEXT */
+/* ======================================= */
+a {
+  color: var(--violet-blue) !important;
+}
+
+a:hover {
+  color: var(--light-blue) !important;
+}
+
+/* ======================================= */
+/* 4. NAVBAR (Violet-Blue Background Example) */
+/* ======================================= */
+.navbar-dark {
+    background-color: var(--violet-blue) !important;
+}
+
+/* Ensure the text and brand are light/white */
+.navbar-dark .navbar-brand,
+.navbar-dark .nav-link {
+    color: var(--text-light) !important;
+}
+
+.navbar-dark .nav-link:hover {
+    color: var(--light-blue) !important;
+}
+
+/* ======================================= */
+/* 5. COMPONENTS (e.g., Card Headers) */
+/* ======================================= */
+.card-header {
+    background-color: var(--violet-blue) !important;
+    color: var(--text-light) !important;
+    border-bottom-color: var(--violet-blue) !important;
+}
+
+/* Highlighted background for Alert Primary/Badges/etc. */
+.bg-primary {
+    background-color: var(--violet-blue) !important;
+}
+.bg-light-gray {
+  background: var(--light-gray) !important;
+}
+
+.text-violet-blue {
+  color: var(--violet-blue) !important;
+}
+
+.shadow-hover-lg {
+    transition: box-shadow 0.3s ease;
+}
+.shadow-hover-lg:hover {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
